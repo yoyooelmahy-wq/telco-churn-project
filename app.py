@@ -1,6 +1,6 @@
 import plotly.express as px
 import streamlit as st
-from src.preprocessing import load_data
+from preprocessing import load_data
 
 st.set_page_config(page_title="Telco Churn Dashboard", layout="wide")
 data = st.cache_data(load_data)()
